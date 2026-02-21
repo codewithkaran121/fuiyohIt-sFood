@@ -91,7 +91,7 @@ const Footer = () => {
               </li>
               <li className="flex justify-between">
                 <span>Sunday</span>
-                <span className="text-foreground">10AMfav - 10PM</span>
+                <span className="text-foreground">10AM - 10PM</span>
               </li>
             </ul>
           </div>
